@@ -1605,11 +1605,11 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/QFvZPd9/spacetoon.png",SPACE TOON TR (backup)
 http://exchange.cdnrdn.com:9090/TR/spacetoonhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Nick_Jr._logo_2023_%28outline%29.svg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",NICK JR TR
-http://xbyte.alwaysdata.net/vavo.php?ID=85708551
+https://tv-m3u8.onrender.com/redirect?url=https://geil.to/live/resolve?url=https://geil.to/live/play/85708551
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Nick_Jr._logo_2023_%28outline%29.svg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",NICK JR TR (backup)
-http://xbyte.alwaysdata.net/vavo.php?ID=707163099
+https://tv-m3u8.onrender.com/redirect?url=https://geil.to/live/resolve?url=https://geil.to/live/play/707163099
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/500px-Nickelodeon_2023_logo_%28outline%29.svg.png?utm_source=tr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",NICKELODEON TR
-http://xbyte.alwaysdata.net/vavo.php?ID=503443750
+https://tv-m3u8.onrender.com/redirect?url=https://geil.to/live/resolve?url=https://geil.to/live/play/503443750
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/500px-Nickelodeon_2023_logo_%28outline%29.svg.png?utm_source=tr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",NICKELODEON TR (backup)
 http://463758a0.ucomist.net/iptv/ZEEDV4QP6HVZU3YXP49H3ECB/6848/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png",HT SPOR
@@ -1617,7 +1617,7 @@ https://ciner-live.ercdn.net/htspor/htspor.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png",HT SPOR
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Pv3Jx9rv/sifir.png",SIFIR TV
-http://exchange.cdnrdn.com:9090/TR/sifirtvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+https://tv-m3u8.onrender.com/redirect?url=https://geil.to/live/resolve?url=https://geil.to/live/play/1553288763
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xSjB51j/aspor.png",A SPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Y4tR1tTm/Ekolsports.jpg",EKOL SPORTS
